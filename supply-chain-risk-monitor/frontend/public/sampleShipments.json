@@ -1,0 +1,112 @@
+[
+    {
+        "shipmentId": "SHP-001",
+        "supplierId": "SUP-001",
+        "origin": "Mumbai",
+        "destination": "Delhi",
+        "etaDays": 3,
+        "actualDays": 7,
+        "status": "Delayed",
+        "value": 75000,
+        "pastIncidents": true
+    },
+    {
+        "shipmentId": "SHP-002",
+        "supplierId": "SUP-001",
+        "origin": "Chennai",
+        "destination": "Bangalore",
+        "etaDays": 2,
+        "actualDays": 2,
+        "status": "Delivered",
+        "value": 12000,
+        "pastIncidents": false
+    },
+    {
+        "shipmentId": "SHP-003",
+        "supplierId": "SUP-002",
+        "origin": "Kolkata",
+        "destination": "Hyderabad",
+        "etaDays": 5,
+        "actualDays": 8,
+        "status": "Stuck",
+        "value": 95000,
+        "pastIncidents": true
+    },
+    {
+        "shipmentId": "SHP-004",
+        "supplierId": "SUP-002",
+        "origin": "Pune",
+        "destination": "Ahmedabad",
+        "etaDays": 4,
+        "actualDays": 4,
+        "status": "In Transit",
+        "value": 30000,
+        "pastIncidents": false
+    },
+    {
+        "shipmentId": "SHP-005",
+        "supplierId": "SUP-003",
+        "origin": "Surat",
+        "destination": "Jaipur",
+        "etaDays": 3,
+        "actualDays": 6,
+        "status": "Delayed",
+        "value": 55000,
+        "pastIncidents": false
+    },
+    {
+        "shipmentId": "SHP-006",
+        "supplierId": "SUP-003",
+        "origin": "Nagpur",
+        "destination": "Bhopal",
+        "etaDays": 2,
+        "actualDays": 2,
+        "status": "Delivered",
+        "value": 8000,
+        "pastIncidents": false
+    },
+    {
+        "shipmentId": "SHP-007",
+        "supplierId": "SUP-004",
+        "origin": "Lucknow",
+        "destination": "Patna",
+        "etaDays": 3,
+        "actualDays": 5,
+        "status": "Delayed",
+        "value": 62000,
+        "pastIncidents": true
+    },
+    {
+        "shipmentId": "SHP-008",
+        "supplierId": "SUP-004",
+        "origin": "Kochi",
+        "destination": "Coimbatore",
+        "etaDays": 1,
+        "actualDays": 1,
+        "status": "Delivered",
+        "value": 5000,
+        "pastIncidents": false
+    },
+    {
+        "shipmentId": "SHP-009",
+        "supplierId": "SUP-001",
+        "origin": "Visakhapatnam",
+        "destination": "Vijayawada",
+        "etaDays": 2,
+        "actualDays": 3,
+        "status": "In Transit",
+        "value": 22000,
+        "pastIncidents": false
+    },
+    {
+        "shipmentId": "SHP-010",
+        "supplierId": "SUP-005",
+        "origin": "Indore",
+        "destination": "Gwalior",
+        "etaDays": 4,
+        "actualDays": 10,
+        "status": "Stuck",
+        "value": 110000,
+        "pastIncidents": true
+    }
+]
